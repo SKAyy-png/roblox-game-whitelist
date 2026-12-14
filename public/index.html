@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Whitelist Dashboard</title>
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="top"><div class="brand"><span class="mark">◆</span><div><b>WHITELIST PANEL</b><small>ROBLOX GAME AUTHORIZATION</small></div></div><span class="live">● PRIVATE PANEL</span></header>
+    <section id="loginView" class="login card">
+      <p class="eyebrow">OWNER ACCESS</p><h1>Welcome back.</h1><p class="muted">Masuk untuk mengelola izin game Roblox.</p>
+      <form id="loginForm"><label>Username</label><input name="username" autocomplete="username" required><label>Password</label><input name="password" type="password" autocomplete="current-password" required><button>LOGIN DASHBOARD</button></form>
+      <p id="loginError" class="error"></p>
+    </section>
+    <section id="appView" hidden>
+      <div class="heading"><div><p class="eyebrow">OVERVIEW</p><h1>Dashboard</h1><p class="muted">Kelola game yang diizinkan memakai system kamu.</p></div><button id="logout" class="secondary">Logout</button></div>
+      <div class="stats"><article class="card"><span>Total game</span><strong id="total">0</strong></article><article class="card"><span>Authorized</span><strong id="active" class="green">0</strong></article></div>
+      <section class="card">
+        <div class="sectionTitle"><div><p class="eyebrow">ACCESS CONTROL</p><h2>Tambah game</h2></div></div>
+        <form id="addForm" class="addForm"><div><label>Universe ID</label><input name="universeId" inputmode="numeric" placeholder="Contoh: 123456789" required></div><div><label>Nama game</label><input name="gameName" placeholder="Nama game Roblox" maxlength="80" required></div><button>+ TAMBAHKAN</button></form>
+        <p id="addError" class="error"></p>
+      </section>
+      <section class="card">
+        <div class="sectionTitle"><div><p class="eyebrow">REGISTERED UNIVERSES</p><h2>Daftar game</h2></div><button id="refresh" class="secondary">Refresh</button></div>
+        <div class="tableWrap"><table><thead><tr><th>GAME</th><th>UNIVERSE ID</th><th>STATUS</th><th>AKSI</th></tr></thead><tbody id="games"></tbody></table></div>
+        <p id="empty" class="muted">Belum ada game yang terdaftar.</p>
+      </section>
+      <section class="card"><p class="eyebrow">AUDIT TRAIL</p><h2>Aktivitas terbaru</h2><div id="logs" class="logs"></div></section>
+      <p class="footer">Whitelist Panel · Private owner dashboard</p>
+    </section>
+  </main>
+  <script src="/assets/app.js" defer></script>
+</body></html>
